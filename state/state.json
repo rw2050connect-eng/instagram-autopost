@@ -87,7 +87,10 @@
     "8dc75aaf-444f-49d7-8ae5-a508fb08c892",
     "16fc8d30-402d-4ebb-a51e-43f653f5a877",
     "60da3ad2-452f-4d0a-825c-f4596093863b",
-    "528b66a4-56ad-44c2-88a1-8fd596a9431c"
+    "528b66a4-56ad-44c2-88a1-8fd596a9431c",
+    "38428b77-f1c6-4f9b-995a-1790b4609c13",
+    "6ab672a0-59ef-4022-9bc6-7ff5b8e31041",
+    "aacb0cea-db8a-44d9-924f-87bb0994261b"
   ],
   "log": [
     {
@@ -2405,6 +2408,14 @@
       "app": "connect",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgSiIJcNE9i/",
+      "story": true
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "evening",
+      "app": "easybuy",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DgSiQiYNfOj/",
       "story": true
     }
   ]
