@@ -1,0 +1,5 @@
+⚡ A slow site loses visitors before they read a word. Quick wins: modern image formats, lazy loading, less JavaScript and a CDN for static files.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#WebPerformance #Frontend #WebDevelopment #MobileDevelopment #Programming
