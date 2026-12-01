@@ -119,7 +119,7 @@ async function easybuyProducts(cfg, exclude, variant, count = 3) {
   const out = []; const seen = new Set(exclude);
   const kws = cfg.productKeywords;
   for (let i = 0; i < kws.length * 2 && out.length < count; i++) {
-    const c = { ...cfg, productKeywords: [pick(kws, DAY * 3 + (variant ? 11 : 0) + i * 5)] };
+    const c = { ...cfg, productKeywords: [pick(kws, DAY * 3 + (variant ? [...variant].reduce((a, ch) => a + ch.charCodeAt(0), 0) : 0) + i * 5)] };
     const live = await easybuyProduct(c, [...seen], variant + i);
     if (live && !seen.has(live.product.id) && live.product.origin !== 'china') { seen.add(live.product.id); out.push(live); }
   }
@@ -136,34 +136,25 @@ async function buildPosts(state) {
     const b = BRANDS[app];
     let post;
     const isEB = app === 'easybuy' || app === 'easybuy2';
-    if (SLOT === 'evening') {
-      if (isEB) {
-        const alt = app === 'easybuy2';
-        const cfg = readJSON('content/easybuy.json');
-        const prods = await easybuyProducts(cfg, [...(state.easybuyHistory || []).slice(-60), ...(alt ? mainReelIds : [])], alt ? 'r2' : 'r1');
-        if (prods.length >= 2) {
-          if (!alt) mainReelIds = prods.map(p => p.product.id);
-          const lines = prods.map(p => `• ${p.title} — ${Number(p.product.price_rwf).toLocaleString('en-US')} RWF`).join('\n');
-          post = { app, reelProducts: prods.map(p => ({ image: p.img, price: p.product.price_rwf, name: p.title })),
-            caption: `${alt ? '🔥 Hot right now on EasyBuy Africa' : "🛍️ Today's picks on EasyBuy Africa"}:\n\n${lines}\n\n🛵 Delivered in Kigali, often in 90 minutes.\n💳 Pay with MoMo, Airtel Money or cash.\n\nOrder on easybuyrw.com or in the EasyBuy Africa app — link in bio.`,
-            tags: ['#DealOfTheDay', '#Reels'], productIds: prods.map(p => p.product.id) };
-        } else {
-          post = { app, ...pick(alt && cfg.postsAlt ? cfg.postsAlt : cfg.posts, Math.floor(DAY / 2) + 8) };
-        }
-      } else {
-        post = { app, ...pick(readJSON(`content/${app}.json`), DAY + 15) };
-      }
-      post.reel = true;
-    } else if (isEB) {
-      // 8 AM Reel for EasyBuy: a service idea (the 5 PM Reel shows live products)
+    if (isEB) {
+      // EasyBuy only ever posts live products with prices (user's choice, 1 Dec 2026)
       const alt = app === 'easybuy2';
       const cfg = readJSON('content/easybuy.json');
-      post = { app, ...pick(alt && cfg.postsAlt ? cfg.postsAlt : cfg.posts, DAY) };
-      post.reel = true;
+      const variant = (SLOT === 'evening' ? 'r' : 'm') + (alt ? '2' : '1');
+      let prods = await easybuyProducts(cfg, [...(state.easybuyHistory || []).slice(-60), ...(alt ? mainReelIds : [])], variant);
+      if (prods.length < 2) prods = await easybuyProducts(cfg, alt ? mainReelIds : [], variant + 'x'); // allow repeats from earlier days
+      if (prods.length < 2) { console.warn(`⚠️ ${app}: not enough store products found — skipped`); continue; }
+      if (!alt) mainReelIds = prods.map(p => p.product.id);
+      const lines = prods.map(p => `• ${p.title} — ${Number(p.product.price_rwf).toLocaleString('en-US')} RWF`).join('\n');
+      post = { app, reelProducts: prods.map(p => ({ image: p.img, price: p.product.price_rwf, name: p.title })),
+        caption: `${alt ? '🔥 Hot right now on EasyBuy Africa' : "🛍️ Today's picks on EasyBuy Africa"}:\n\n${lines}\n\n🛵 Delivered in Kigali, often in 90 minutes.\n💳 Pay with MoMo, Airtel Money or cash.\n\nOrder on easybuyrw.com or in the EasyBuy Africa app — link in bio.`,
+        tags: ['#DealOfTheDay', '#Reels'], productIds: prods.map(p => p.product.id) };
     } else {
-      post = { app, ...pick(readJSON(`content/${app}.json`), DAY) };
-      post.reel = true; // 8 AM is a Reel too (user's choice, 16 Nov 2026)
+      post = { app, ...pick(readJSON(`content/${app}.json`), SLOT === 'evening' ? DAY + 15 : DAY) };
     }
+    post.reel = true;
+    // 5 PM: Reel (+ Story). 8 AM: Story only (user's choice, 1 Dec 2026)
+    if (SLOT === 'morning') post.storyOnly = true;
     // Instagram allows at most 5 hashtags
     const tags = [...new Set([...(post.tags || []), ...b.baseTags])].slice(0, 5).join(' ');
     post.fullCaption = `${post.caption}\n\n${tags}`;
@@ -279,7 +270,7 @@ async function record(entry, accounts, history = []) {
   }
 
   // Reel covers (grid preview pictures) go on a separate 'covers' branch that is replaced every run
-  const withCover = posts.filter(p => p.cover && fs.existsSync(p.cover));
+  const withCover = posts.filter(p => !p.storyOnly && p.cover && fs.existsSync(p.cover));
   if (!NO_GIT && withCover.length) {
     try {
       const idx = path.join(require('os').tmpdir(), `covers-index-${process.pid}`);
@@ -313,7 +304,11 @@ async function record(entry, accounts, history = []) {
     let entry;
     try {
       let res;
-      if (p.reel) {
+      if (p.storyOnly) { // 8 AM: Story only
+        await igPublishReel(acc, p.file, '', 'STORIES');
+        console.log(`📲 ${p.app} (${SLOT}): posted to Story`);
+        entry = { date: DATE, slot: SLOT, app: p.app, ok: true, story: true, storyOnly: true };
+      } else if (p.reel) {
         try { res = await igPublishReel(acc, p.file, p.fullCaption, 'REELS', p.coverUrl); }
         catch (e) { // never lose a Reel because of its cover picture
           if (!p.coverUrl || !/^(create reel|upload reel|reel processing)/.test(e.message)) throw e;
@@ -321,9 +316,11 @@ async function record(entry, accounts, history = []) {
           res = await igPublishReel(acc, p.file, p.fullCaption, 'REELS');
         }
       } else res = await igPublish(acc, url, p.fullCaption);
+      if (!p.storyOnly) {
       console.log(`✅ ${p.app} (${SLOT}): ${res.permalink}`);
       entry = { date: DATE, slot: SLOT, app: p.app, ok: true, permalink: res.permalink };
-      if (p.reel) { // the same video also goes to the account's Story
+      }
+      if (p.reel && !p.storyOnly) { // the same video also goes to the account's Story
         try { await igPublishReel(acc, p.file, '', 'STORIES'); entry.story = true; console.log(`📲 ${p.app}: also posted to Story`); }
         catch (e) { entry.story = false; entry.storyError = e.message.slice(0, 200); console.warn(`⚠️ ${p.app}: Story not posted — ${e.message.slice(0, 200)}`); }
       }
