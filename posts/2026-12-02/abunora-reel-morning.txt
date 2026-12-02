@@ -1,0 +1,5 @@
+📱 Want to build your first app? Choose one cross-platform framework, solve one small problem on one screen, connect a ready backend and test on a real device before publishing.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#Flutter #ReactNative #WebDevelopment #MobileDevelopment #Programming
