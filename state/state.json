@@ -2905,6 +2905,14 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "morning",
+      "app": "worksmart",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
     }
   ]
 }
