@@ -111,7 +111,10 @@
     "e08adfeb-9ec8-40dc-a791-7d704df1fff6",
     "c3194658-2de5-47b5-a90a-38db9033d09a",
     "475b9a16-5d90-4630-b6bd-e438a78cc2a1",
-    "2333b0de-46d7-444a-bd82-5ff10ac290c7"
+    "2333b0de-46d7-444a-bd82-5ff10ac290c7",
+    "e81403e6-5261-4ef9-a90e-acea193dc4d4",
+    "2c050b4d-d55c-4c73-b311-1593a949309c",
+    "a81d1146-4707-4065-82fc-ccafbd518765"
   ],
   "log": [
     {
@@ -2883,6 +2886,14 @@
       "date": "2026-12-02",
       "slot": "morning",
       "app": "easybuy",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "morning",
+      "app": "easybuy2",
       "ok": true,
       "story": true,
       "storyOnly": true
