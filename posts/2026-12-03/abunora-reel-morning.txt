@@ -1,0 +1,5 @@
+🎯 Still fighting to center a div? Put these three lines on the parent: display flex, justify-content center, align-items center. Done. Grid works too: display grid + place-items center.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#CSS #Frontend #WebDevelopment #MobileDevelopment #Programming
