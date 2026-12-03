@@ -3054,6 +3054,14 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "morning",
+      "app": "findit",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
     }
   ]
 }
