@@ -3062,6 +3062,14 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "morning",
+      "app": "abunora",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
     }
   ]
 }
