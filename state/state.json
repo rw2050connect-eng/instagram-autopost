@@ -123,12 +123,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-01",
-      "app": "findme",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/DfMbnC7Ghsl/"
-    },
-    {
       "date": "2026-11-02",
       "app": "connect",
       "ok": true,
@@ -3114,6 +3108,14 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "evening",
+      "app": "connect",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/Dgh--CcC_Ah/",
+      "story": true
     }
   ]
 }
