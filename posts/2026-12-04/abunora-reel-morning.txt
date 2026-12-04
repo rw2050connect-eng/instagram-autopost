@@ -1,0 +1,5 @@
+🔐 API keys pushed to GitHub get found by bots within minutes. Keep secrets in environment variables, ignore your .env file and rotate any key that was ever exposed.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#CyberSecurity #Git #WebDevelopment #MobileDevelopment #Programming
