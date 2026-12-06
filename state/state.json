@@ -124,12 +124,6 @@
   "log": [
     {
       "date": "2026-11-05",
-      "app": "worksmart",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/DfWV3z9k3_r/"
-    },
-    {
-      "date": "2026-11-05",
       "app": "findme",
       "ok": true,
       "permalink": "https://www.instagram.com/p/DfWV5Pvk44T/"
@@ -3162,6 +3156,14 @@
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Dgkk1bfuscO/",
       "story": true
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "morning",
+      "app": "connect",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
     }
   ]
 }
