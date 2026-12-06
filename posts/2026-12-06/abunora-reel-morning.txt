@@ -1,0 +1,5 @@
+📲 Most visitors will open your site on a phone. Design mobile-first, use flexible units, test small screens early and keep buttons big enough to tap.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#ResponsiveDesign #UXDesign #WebDevelopment #MobileDevelopment #Programming
