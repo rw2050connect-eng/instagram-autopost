@@ -1,0 +1,5 @@
+🌿 A simple Git habit saves teams hours: one branch per feature, small commits with clear messages, a pull request for review, then merge and clean up.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#Git #Coding #WebDevelopment #MobileDevelopment #Programming
