@@ -124,12 +124,6 @@
   "log": [
     {
       "date": "2026-11-11",
-      "app": "easybuy2",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/Dflyl-Hjd2d/"
-    },
-    {
-      "date": "2026-11-11",
       "app": "vamos",
       "ok": true,
       "permalink": "https://www.instagram.com/p/DflynLqjcG5/"
@@ -3242,6 +3236,14 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "evening",
+      "app": "connect",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DgsSNk_PhM_/",
+      "story": true
     }
   ]
 }
