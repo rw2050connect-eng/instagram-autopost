@@ -123,12 +123,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-11",
-      "app": "findit",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/DflyrcHDUHX/"
-    },
-    {
       "date": "2026-11-12",
       "app": "connect",
       "ok": true,
@@ -3249,6 +3243,14 @@
       "app": "vamos",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgsSpWUv7tK/",
+      "story": true
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "evening",
+      "app": "worksmart",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DgsSy4_Bagt/",
       "story": true
     }
   ]
