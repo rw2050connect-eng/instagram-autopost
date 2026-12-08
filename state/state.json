@@ -124,12 +124,6 @@
   "log": [
     {
       "date": "2026-11-10",
-      "app": "findme",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/DfjN5DRjhw0/"
-    },
-    {
-      "date": "2026-11-10",
       "app": "findit",
       "ok": true,
       "permalink": "https://www.instagram.com/p/DfjN6nADoaW/"
@@ -3231,6 +3225,14 @@
       "date": "2026-12-08",
       "slot": "morning",
       "app": "vamos",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "morning",
+      "app": "worksmart",
       "ok": true,
       "story": true,
       "storyOnly": true
