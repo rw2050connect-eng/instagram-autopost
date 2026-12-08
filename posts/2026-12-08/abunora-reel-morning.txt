@@ -1,0 +1,5 @@
+🔌 A good API needs almost no explanation. Clear resource names, correct HTTP status codes, pagination for big lists and real examples in the docs.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#API #Backend #WebDevelopment #MobileDevelopment #Programming
