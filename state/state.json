@@ -123,12 +123,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-12",
-      "app": "findit",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/DfoXddcDXoS/"
-    },
-    {
       "date": "2026-11-13",
       "app": "connect",
       "ok": true,
@@ -3261,6 +3255,14 @@
       "date": "2026-12-09",
       "slot": "morning",
       "app": "easybuy2",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "morning",
+      "app": "vamos",
       "ok": true,
       "story": true,
       "storyOnly": true
