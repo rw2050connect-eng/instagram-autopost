@@ -124,12 +124,6 @@
   "log": [
     {
       "date": "2026-11-15",
-      "app": "easybuy2",
-      "ok": true,
-      "permalink": "https://www.instagram.com/p/DfwFxqrG_OG/"
-    },
-    {
-      "date": "2026-11-15",
       "app": "vamos",
       "ok": true,
       "permalink": "https://www.instagram.com/p/DfwFzdpjsT6/"
@@ -3295,6 +3289,14 @@
       "date": "2026-12-10",
       "slot": "morning",
       "app": "vamos",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "morning",
+      "app": "worksmart",
       "ok": true,
       "story": true,
       "storyOnly": true
