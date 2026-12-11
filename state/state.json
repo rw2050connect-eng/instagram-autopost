@@ -125,14 +125,6 @@
     {
       "date": "2026-11-16",
       "slot": "evening",
-      "app": "findme",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DfzqGfeidNj/",
-      "story": true
-    },
-    {
-      "date": "2026-11-16",
-      "slot": "evening",
       "app": "findit",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DfzqPR6CVGp/",
@@ -3321,6 +3313,14 @@
       "app": "worksmart",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Dg0BOzhx5AY/",
+      "story": true
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "evening",
+      "app": "findme",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/Dg0BW8SRB-V/",
       "story": true
     }
   ]
