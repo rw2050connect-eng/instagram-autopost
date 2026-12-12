@@ -1,0 +1,5 @@
+✍️ Clear names, small functions and a short comment where the 'why' isn't obvious. Future-you will be grateful.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#CleanCode #SoftwareEngineering #WebDevelopment #MobileDevelopment #Programming
