@@ -125,14 +125,6 @@
     {
       "date": "2026-11-19",
       "slot": "morning",
-      "app": "easybuy",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Df6ZeCcG1DL/",
-      "story": true
-    },
-    {
-      "date": "2026-11-19",
-      "slot": "morning",
       "app": "easybuy2",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Df6ZnH1jJDL/",
@@ -3319,6 +3311,13 @@
       "date": "2026-12-14",
       "slot": "morning",
       "app": "connect",
+      "ok": false,
+      "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "app": "easybuy",
       "ok": false,
       "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     }
