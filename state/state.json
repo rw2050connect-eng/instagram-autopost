@@ -125,14 +125,6 @@
     {
       "date": "2026-11-19",
       "slot": "morning",
-      "app": "findit",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Df6aKrdncL7/",
-      "story": true
-    },
-    {
-      "date": "2026-11-19",
-      "slot": "morning",
       "app": "abunora",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Df6aTwZDF4T/",
@@ -3314,6 +3306,13 @@
       "date": "2026-12-14",
       "slot": "morning",
       "app": "findme",
+      "ok": false,
+      "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "app": "findit",
       "ok": false,
       "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     }
