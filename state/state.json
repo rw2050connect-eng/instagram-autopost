@@ -125,14 +125,6 @@
     {
       "date": "2026-11-19",
       "slot": "morning",
-      "app": "worksmart",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Df6Z5phnVTg/",
-      "story": true
-    },
-    {
-      "date": "2026-11-19",
-      "slot": "morning",
       "app": "findme",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Df6aCZigE9D/",
@@ -3318,6 +3310,13 @@
       "app": "vamos",
       "ok": false,
       "error": "create reel: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A4fhvSrcF8R5RKZ9tAPtdC9\"}}"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "app": "worksmart",
+      "ok": false,
+      "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     }
   ]
 }
