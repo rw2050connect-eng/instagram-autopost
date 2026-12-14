@@ -124,14 +124,6 @@
   "log": [
     {
       "date": "2026-11-19",
-      "slot": "morning",
-      "app": "abunora",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Df6aTwZDF4T/",
-      "story": true
-    },
-    {
-      "date": "2026-11-19",
       "slot": "evening",
       "app": "connect",
       "ok": true,
@@ -3315,6 +3307,13 @@
       "app": "findit",
       "ok": false,
       "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "app": "abunora",
+      "ok": false,
+      "error": "create reel: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Apt97kZoYPigdKiYyHecju8\"}}"
     }
   ]
 }
