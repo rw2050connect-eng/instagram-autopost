@@ -1,0 +1,5 @@
+🗄️ A slow app is often a slow database. Add indexes on columns you filter by, select only what you need, avoid N+1 queries and paginate large results.
+
+Follow @_abu_nora_ for daily web & mobile dev tips.
+
+#Database #Backend #WebDevelopment #MobileDevelopment #Programming
