@@ -125,14 +125,6 @@
     {
       "date": "2026-11-19",
       "slot": "evening",
-      "app": "connect",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Df7XD8oAOnT/",
-      "story": true
-    },
-    {
-      "date": "2026-11-19",
-      "slot": "evening",
       "app": "easybuy",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Df7XNiAgCXF/",
@@ -3314,6 +3306,14 @@
       "app": "abunora",
       "ok": false,
       "error": "create reel: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Apt97kZoYPigdKiYyHecju8\"}}"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "evening",
+      "app": "connect",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/Dg7u9csBE7Q/",
+      "story": true
     }
   ]
 }
