@@ -124,14 +124,6 @@
   "log": [
     {
       "date": "2026-11-20",
-      "slot": "morning",
-      "app": "abunora",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Df9ACo-j6sX/",
-      "story": true
-    },
-    {
-      "date": "2026-11-20",
       "slot": "evening",
       "app": "connect",
       "ok": true,
@@ -3311,6 +3303,14 @@
       "date": "2026-12-15",
       "slot": "morning",
       "app": "findit",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "morning",
+      "app": "abunora",
       "ok": true,
       "story": true,
       "storyOnly": true
