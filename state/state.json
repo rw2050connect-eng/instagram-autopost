@@ -125,14 +125,6 @@
     {
       "date": "2026-11-21",
       "slot": "evening",
-      "app": "connect",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgAgmNLgKoA/",
-      "story": true
-    },
-    {
-      "date": "2026-11-21",
-      "slot": "evening",
       "app": "easybuy",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgAgvpqAAw3/",
@@ -3313,6 +3305,14 @@
       "app": "abunora",
       "ok": false,
       "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "evening",
+      "app": "connect",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhA4mSLBdOs/",
+      "story": true
     }
   ]
 }
