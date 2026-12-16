@@ -123,14 +123,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-21",
-      "slot": "evening",
-      "app": "abunora",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgAh_gqjULM/",
-      "story": true
-    },
-    {
       "date": "2026-11-22",
       "slot": "morning",
       "app": "connect",
@@ -3312,6 +3304,14 @@
       "app": "findit",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhA5fqWMGFw/",
+      "story": true
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "evening",
+      "app": "abunora",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhA5oswBYNM/",
       "story": true
     }
   ]
