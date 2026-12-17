@@ -124,14 +124,6 @@
   "log": [
     {
       "date": "2026-11-22",
-      "slot": "morning",
-      "app": "abunora",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgCIlUyjpqh/",
-      "story": true
-    },
-    {
-      "date": "2026-11-22",
       "slot": "evening",
       "app": "connect",
       "ok": true,
@@ -3313,6 +3305,13 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "morning",
+      "app": "abunora",
+      "ok": false,
+      "error": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     }
   ]
 }
