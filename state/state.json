@@ -125,14 +125,6 @@
     {
       "date": "2026-11-23",
       "slot": "evening",
-      "app": "connect",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgFqOMsk16V/",
-      "story": true
-    },
-    {
-      "date": "2026-11-23",
-      "slot": "evening",
       "app": "easybuy",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgFqY8BEznk/",
@@ -3308,6 +3300,14 @@
       "date": "2026-12-18",
       "slot": "morning",
       "app": "findit",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "morning",
+      "app": "abunora",
       "ok": true,
       "story": true,
       "storyOnly": true
