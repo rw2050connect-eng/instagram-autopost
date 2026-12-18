@@ -125,14 +125,6 @@
     {
       "date": "2026-11-23",
       "slot": "evening",
-      "app": "worksmart",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgFq0hxExPa/",
-      "story": true
-    },
-    {
-      "date": "2026-11-23",
-      "slot": "evening",
       "app": "findme",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgFq-TlEyxY/",
@@ -3310,6 +3302,14 @@
       "app": "easybuy2",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhGCbm3NhDl/",
+      "story": true
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "evening",
+      "app": "vamos",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhGClo3NS84/",
       "story": true
     }
   ]
