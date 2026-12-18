@@ -42,7 +42,7 @@ const IG_USERNAMES = {
   findme: 'find_me_nearby',
   findit: 'find250_',
   connect: '2050connect',
-  abunora: '_abu_nora_', // linked to the Abu Nora Page on 16 Nov 2026
+  abunora: '', // posting stopped at the user's request on 18 Dec 2026 (was '_abu_nora_')
 };
 // The GitHub secret IG_ACCOUNTS holds a long-lived Facebook user token (from Graph API Explorer).
 // From it we get each Page's token (Page tokens made from a long-lived user token never expire)
