@@ -1,8 +1,5 @@
 {
   "easybuyHistory": [
-    "b0ffde00-199f-4b7d-a9e1-29342e0b4938",
-    "d0dc1334-89d7-49a6-975c-db806cd1bde7",
-    "56b836e8-5c7d-4c67-b24b-bc5216a97318",
     "588cc76d-3689-4a04-897d-650112d9742c",
     "a81d1146-4707-4065-82fc-ccafbd518765",
     "1687a8b1-3dd4-44ae-8821-832c69df8b06",
@@ -119,18 +116,12 @@
     "588cc76d-3689-4a04-897d-650112d9742c",
     "e58bfc1d-973d-43e3-9f25-8e6f6cc86c77",
     "45652abf-be21-4d8e-bd55-6c4e0ebf68eb",
-    "7fab58b5-5c31-41cb-8099-5716c134b580"
+    "7fab58b5-5c31-41cb-8099-5716c134b580",
+    "a91fb637-53bd-417b-a630-c2440eb689cb",
+    "8ec03435-0d99-41fa-83a5-8276cd5f3862",
+    "52f612b2-22e6-49dc-8f75-2a39f7a25634"
   ],
   "log": [
-    {
-      "date": "2026-11-23",
-      "slot": "morning",
-      "app": "easybuy2",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgEsqrKDosh/",
-      "story": false,
-      "storyError": "upload reel: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
     {
       "date": "2026-11-23",
       "slot": "morning",
@@ -3309,6 +3300,14 @@
       "date": "2026-12-18",
       "slot": "morning",
       "app": "connect",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "morning",
+      "app": "easybuy",
       "ok": true,
       "story": true,
       "storyOnly": true
