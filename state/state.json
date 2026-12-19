@@ -125,14 +125,6 @@
     {
       "date": "2026-11-24",
       "slot": "evening",
-      "app": "connect",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgIPAIUjE4e/",
-      "story": true
-    },
-    {
-      "date": "2026-11-24",
-      "slot": "evening",
       "app": "easybuy",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgIPJ3yDL03/",
@@ -3312,6 +3304,14 @@
       "ok": true,
       "story": true,
       "storyOnly": true
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "evening",
+      "app": "connect",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhIm45WIg5X/",
+      "story": true
     }
   ]
 }
