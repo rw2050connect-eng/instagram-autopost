@@ -68,13 +68,13 @@ function saveAccounts(acc) {
 async function loadAccounts() {
   const acc = loadSaved();
   const wanted = Object.entries(IG_USERNAMES).filter(([, u]) => u);
-  if (RAW && wanted.some(([app]) => !acc[app])) {
+  if (RAW) { // refresh every run: new permissions on the key reach the Page tokens straight away
     let url = `${GRAPH}/me/accounts?fields=name,access_token,instagram_business_account{id,username}&limit=100&access_token=${encodeURIComponent(RAW)}`;
     const pages = [];
     while (url) { const j = await (await fetch(url)).json(); if (j.error) { console.warn('⚠️ Facebook login problem:', j.error.message); break; } pages.push(...(j.data || [])); url = j.paging && j.paging.next; }
     for (const [app, user] of wanted) {
       const p = pages.find(p => p.instagram_business_account && p.instagram_business_account.username.toLowerCase() === user.toLowerCase());
-      if (p) { acc[app] = { user_id: p.instagram_business_account.id, username: user, token: p.access_token, page: p.name }; console.log(`🔗 ${app} → @${user} (Page: ${p.name})`); }
+      if (p) { acc[app] = { user_id: p.instagram_business_account.id, username: user, token: p.access_token, page: p.name, page_id: p.id }; console.log(`🔗 ${app} → @${user} (Page: ${p.name})`); }
       else if (!acc[app]) console.warn(`⚠️ ${app}: @${user} is not linked to any of your Facebook Pages yet`);
     }
   }
@@ -180,6 +180,27 @@ async function igPublish(acc, imageUrl, caption) {
   if (!j.id) throw new Error('publish: ' + JSON.stringify(j));
   const p = await (await fetch(`${GRAPH}/${j.id}?fields=permalink&access_token=${encodeURIComponent(acc.token)}`)).json();
   return { id: j.id, permalink: p.permalink };
+}
+
+// Facebook Page: the same video as a Page Reel (5 PM) or Page Story (8 AM)
+async function fbPublish(acc, file, caption, kind = 'reel') {
+  if (!acc.page_id) throw new Error('Page id unknown');
+  const edge = kind === 'story' ? 'video_stories' : 'video_reels';
+  const q = (o) => new URLSearchParams({ ...o, access_token: acc.token });
+  let r = await (await fetch(`${GRAPH}/${acc.page_id}/${edge}`, { method: 'POST', body: q({ upload_phase: 'start' }) })).json();
+  if (!r.video_id) throw new Error('start ' + JSON.stringify(r.error || r).slice(0, 200));
+  const buf = fs.readFileSync(file);
+  const up = await (await fetch(r.upload_url || `https://rupload.facebook.com/video-upload/v26.0/${r.video_id}`, {
+    method: 'POST', headers: { Authorization: `OAuth ${acc.token}`, offset: '0', file_size: String(buf.length) }, body: buf })).json();
+  if (!up.success) throw new Error('upload ' + JSON.stringify(up).slice(0, 200));
+  const fin = kind === 'story' ? { upload_phase: 'finish', video_id: r.video_id }
+    : { upload_phase: 'finish', video_id: r.video_id, video_state: 'PUBLISHED', description: caption };
+  for (let k = 0; k < 6; k++) { // Facebook may still be processing the upload
+    const f = await (await fetch(`${GRAPH}/${acc.page_id}/${edge}`, { method: 'POST', body: q(fin) })).json();
+    if (f.success || f.post_id) return f.post_id || r.video_id;
+    if (k === 5) throw new Error('finish ' + JSON.stringify(f.error || f).slice(0, 200));
+    await sleep(10000);
+  }
 }
 
 // type REELS (feed + Reels tab) or STORIES (24-hour Story; no caption)
@@ -328,6 +349,10 @@ async function record(entry, accounts, history = []) {
       failures++;
       console.error(`❌ ${p.app}: ${e.message}`);
       entry = { date: DATE, slot: SLOT, app: p.app, ok: false, error: e.message.slice(0, 300) };
+    }
+    if (entry.ok && p.reel && p.file) { // also share to the linked Facebook Page
+      try { await fbPublish(acc, p.file, p.fullCaption, p.storyOnly ? 'story' : 'reel'); entry.fb = true; console.log(`📘 ${p.app}: also on Facebook (${acc.page}) as a ${p.storyOnly ? 'Story' : 'Reel'}`); }
+      catch (e) { entry.fb = false; entry.fbError = e.message.slice(0, 200); console.warn(`⚠️ ${p.app}: Facebook post failed — ${e.message.slice(0, 200)}`); }
     }
     await record(entry, accounts, entry.ok ? [p.productId, ...(p.productIds || [])].filter(Boolean) : []);
   }
