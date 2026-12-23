@@ -123,14 +123,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-27",
-      "slot": "evening",
-      "app": "abunora",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgP-Zu_RdDC/",
-      "story": true
-    },
-    {
       "date": "2026-11-28",
       "slot": "morning",
       "app": "connect",
@@ -3309,6 +3301,14 @@
       "date": "2026-12-23",
       "slot": "morning",
       "app": "findme",
+      "ok": true,
+      "story": true,
+      "storyOnly": true
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "morning",
+      "app": "findit",
       "ok": true,
       "story": true,
       "storyOnly": true
