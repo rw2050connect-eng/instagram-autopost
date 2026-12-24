@@ -125,14 +125,6 @@
     {
       "date": "2026-11-28",
       "slot": "evening",
-      "app": "findme",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgSiz3FN2zl/",
-      "story": true
-    },
-    {
-      "date": "2026-11-28",
-      "slot": "evening",
       "app": "findit",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgSi86Nt_cx/",
@@ -3314,6 +3306,15 @@
       "date": "2026-12-24",
       "slot": "morning",
       "app": "findme",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "morning",
+      "app": "findit",
       "ok": true,
       "story": true,
       "storyOnly": true,
