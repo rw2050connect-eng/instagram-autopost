@@ -125,14 +125,6 @@
     {
       "date": "2026-12-01",
       "slot": "evening",
-      "app": "worksmart",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/DgaRQN7Mly2/",
-      "story": true
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "evening",
       "app": "findme",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DgaRZKAsWWf/",
@@ -3363,6 +3355,15 @@
       "app": "vamos",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhdNxiGyHtF/",
+      "story": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "evening",
+      "app": "worksmart",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhdN7bMyWmS/",
       "story": true,
       "fb": true
     }
