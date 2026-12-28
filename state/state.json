@@ -125,14 +125,6 @@
     {
       "date": "2026-12-02",
       "slot": "morning",
-      "app": "findme",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-02",
-      "slot": "morning",
       "app": "findit",
       "ok": true,
       "story": true,
@@ -3370,6 +3362,15 @@
       "date": "2026-12-28",
       "slot": "morning",
       "app": "findme",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "morning",
+      "app": "findit",
       "ok": true,
       "story": true,
       "storyOnly": true,
