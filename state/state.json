@@ -125,14 +125,6 @@
     {
       "date": "2026-12-02",
       "slot": "evening",
-      "app": "easybuy2",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Dgc1yD2Ozte/",
-      "story": true
-    },
-    {
-      "date": "2026-12-02",
-      "slot": "evening",
       "app": "vamos",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Dgc17IbO3vF/",
@@ -3377,6 +3369,15 @@
       "app": "vamos",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/Dhfyf5QB97c/",
+      "story": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "evening",
+      "app": "worksmart",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhfypzuBnMI/",
       "story": true,
       "fb": true
     }
