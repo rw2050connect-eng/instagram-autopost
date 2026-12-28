@@ -125,14 +125,6 @@
     {
       "date": "2026-12-02",
       "slot": "morning",
-      "app": "findit",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-02",
-      "slot": "morning",
       "app": "abunora",
       "ok": true,
       "story": true,
@@ -3374,6 +3366,15 @@
       "ok": true,
       "story": true,
       "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "evening",
+      "app": "connect",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhfyBmJhdvP/",
+      "story": true,
       "fb": true
     }
   ]
