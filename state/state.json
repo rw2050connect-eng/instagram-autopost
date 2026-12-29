@@ -125,14 +125,6 @@
     {
       "date": "2026-12-03",
       "slot": "morning",
-      "app": "vamos",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-03",
-      "slot": "morning",
       "app": "worksmart",
       "ok": true,
       "story": true,
@@ -3384,6 +3376,15 @@
       "date": "2026-12-29",
       "slot": "morning",
       "app": "findme",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "morning",
+      "app": "findit",
       "ok": true,
       "story": true,
       "storyOnly": true,
