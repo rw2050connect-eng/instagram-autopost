@@ -1,8 +1,5 @@
 {
   "easybuyHistory": [
-    "9686d465-0858-4142-93e2-df0695713ec0",
-    "223d74ee-e18a-4057-b0a6-dabb8b3310ba",
-    "e1b05b05-3c54-4aa9-a426-194b100741c4",
     "89864455-770f-459a-b588-7e61a291a568",
     "5a79a1f1-b1ff-499b-b9fd-ffd9018517a5",
     "4fe8b41b-96f6-4df1-b25c-dd626a34c420",
@@ -119,17 +116,12 @@
     "b0ffde00-199f-4b7d-a9e1-29342e0b4938",
     "bef6b7b8-6801-467b-9df9-9f7528ce6f04",
     "75506328-9165-4e41-a220-ec1888087bdd",
-    "570ad7d8-6c63-4c92-939d-a58fc147d348"
+    "570ad7d8-6c63-4c92-939d-a58fc147d348",
+    "9686d465-0858-4142-93e2-df0695713ec0",
+    "8aeec6ba-3eeb-41cb-87fb-57aba80ccd35",
+    "44be1718-c1af-4028-b895-0bfe84df9044"
   ],
   "log": [
-    {
-      "date": "2026-12-03",
-      "slot": "morning",
-      "app": "findme",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
     {
       "date": "2026-12-03",
       "slot": "morning",
@@ -3388,6 +3380,15 @@
       "app": "connect",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhiWyzDhyAs/",
+      "story": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "evening",
+      "app": "easybuy",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhiW9B5Bhlw/",
       "story": true,
       "fb": true
     }
