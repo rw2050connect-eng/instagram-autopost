@@ -124,14 +124,6 @@
   "log": [
     {
       "date": "2026-12-03",
-      "slot": "morning",
-      "app": "abunora",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-03",
       "slot": "evening",
       "app": "connect",
       "ok": true,
@@ -3390,6 +3382,15 @@
       "app": "easybuy2",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhiXGfshc5L/",
+      "story": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "evening",
+      "app": "vamos",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhiXQXdB9Di/",
       "story": true,
       "fb": true
     }
