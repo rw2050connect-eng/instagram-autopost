@@ -125,14 +125,6 @@
     {
       "date": "2026-12-04",
       "slot": "morning",
-      "app": "easybuy",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "morning",
       "app": "easybuy2",
       "ok": true,
       "story": true,
@@ -3398,6 +3390,15 @@
       "date": "2026-12-30",
       "slot": "morning",
       "app": "findme",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "morning",
+      "app": "findit",
       "ok": true,
       "story": true,
       "storyOnly": true,
