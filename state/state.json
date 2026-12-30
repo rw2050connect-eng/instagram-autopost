@@ -1,8 +1,5 @@
 {
   "easybuyHistory": [
-    "f40473c1-6db8-4748-80ca-311e81ecff8b",
-    "d62fac82-0597-46c2-b54c-5f376a86109a",
-    "6e5fe898-0ba7-45fb-9f1d-c9f21929c97f",
     "22d6ec4e-927d-465a-b728-9f038fc67216",
     "d4de8ede-ea98-4d2c-8bb0-b00abc77cd7c",
     "f6f54474-37f8-482a-a4ae-d5e4f510c34f",
@@ -119,17 +116,12 @@
     "7bd37862-fa09-4b26-b4eb-f074ae9512f7",
     "c45cbada-ff4e-40d2-b6fd-31bf75c921be",
     "fda30d79-614e-4026-9af4-93522dad49a1",
-    "b93449d5-fb8b-4695-9262-54bbef6a0738"
+    "b93449d5-fb8b-4695-9262-54bbef6a0738",
+    "3a8a60b5-c1cc-404f-b413-7b1f92fbd27c",
+    "107c4147-2f1c-4866-b3aa-7d267ac4aa23",
+    "0d0d9a96-5afe-4504-b4de-43acc45f0e5c"
   ],
   "log": [
-    {
-      "date": "2026-12-03",
-      "slot": "evening",
-      "app": "findme",
-      "ok": true,
-      "permalink": "https://www.instagram.com/reel/Dgfa5qGMiri/",
-      "story": true
-    },
     {
       "date": "2026-12-03",
       "slot": "evening",
@@ -3394,6 +3386,15 @@
       "date": "2026-12-30",
       "slot": "morning",
       "app": "easybuy",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "morning",
+      "app": "easybuy2",
       "ok": true,
       "story": true,
       "storyOnly": true,
