@@ -125,14 +125,6 @@
     {
       "date": "2026-12-06",
       "slot": "morning",
-      "app": "easybuy",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-06",
-      "slot": "morning",
       "app": "easybuy2",
       "ok": true,
       "story": true,
@@ -3432,6 +3424,15 @@
       "app": "easybuy2",
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhqF_wkIFGl/",
+      "story": true,
+      "fb": true
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "app": "vamos",
+      "ok": true,
+      "permalink": "https://www.instagram.com/reel/DhqGLGcoABE/",
       "story": true,
       "fb": true
     }
