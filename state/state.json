@@ -125,14 +125,6 @@
     {
       "date": "2026-12-06",
       "slot": "morning",
-      "app": "findme",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
-    {
-      "date": "2026-12-06",
-      "slot": "morning",
       "app": "findit",
       "ok": true,
       "story": true,
@@ -3437,6 +3429,15 @@
       "ok": true,
       "permalink": "https://www.instagram.com/reel/DhqGt4RITNj/",
       "story": true,
+      "fb": true
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "morning",
+      "app": "connect",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
       "fb": true
     }
   ]
