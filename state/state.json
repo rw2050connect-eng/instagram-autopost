@@ -1,8 +1,5 @@
 {
   "easybuyHistory": [
-    "c7de7e11-ed71-455c-8535-9f8526462f6a",
-    "617b992e-29b8-4397-809b-42cac533d8e0",
-    "ad6ee568-2df9-48c6-86d3-c104bf37b2a3",
     "1ae545f7-81e7-4cda-9d71-117d59e01645",
     "a91fb637-53bd-417b-a630-c2440eb689cb",
     "94133321-bacc-441a-a6d8-50ebb96f3e48",
@@ -119,17 +116,12 @@
     "32fb7890-d8ad-47ff-b6a6-5fa7155da525",
     "f9b4cb21-c725-48e7-992e-f76313b4183b",
     "7cb44e74-9468-41af-9549-dd502873f05c",
-    "28b267ac-e347-4f15-9999-288f9612866a"
+    "28b267ac-e347-4f15-9999-288f9612866a",
+    "01ffe95d-8c27-4fb3-8cf2-995d66973f60",
+    "d3169f3e-5e42-4b4d-b630-17aaf33065cc",
+    "826cc9d8-d5cc-48ce-9fb4-64b2bb9aae6d"
   ],
   "log": [
-    {
-      "date": "2026-12-06",
-      "slot": "morning",
-      "app": "abunora",
-      "ok": true,
-      "story": true,
-      "storyOnly": true
-    },
     {
       "date": "2026-12-06",
       "slot": "evening",
@@ -3436,6 +3428,15 @@
       "date": "2027-01-02",
       "slot": "morning",
       "app": "easybuy",
+      "ok": true,
+      "story": true,
+      "storyOnly": true,
+      "fb": true
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "morning",
+      "app": "easybuy2",
       "ok": true,
       "story": true,
       "storyOnly": true,
